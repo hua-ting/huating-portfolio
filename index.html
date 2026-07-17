@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>华挺 · Java 后端 &amp; AI 应用开发工程师 | 2026届应届生求职</title>
+<meta name="description" content="华挺 - 2026届软件工程本科应届生，Java后端开发工程师。专注Spring Boot 3、Spring AI、LangChain4j与AI Agent应用开发。拥有科大讯飞实习经验，独立完成两个企业级AI项目。" />
+<meta name="keywords" content="华挺,Java后端,Spring Boot,Spring AI,LangChain4j,AI Agent,RAG,PGvector,求职,应届生,Java21" />
+<meta name="author" content="华挺" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="华挺 · Java 后端 &amp; AI 应用开发工程师" />
+<meta property="og:description" content="2026届软件工程本科 · 专注Java后端工程与AI Agent应用落地 | 2个企业级AI项目 | 科大讯飞7个月实习" />
+<meta property="og:site_name" content="华挺的个人网站" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="华挺 · Java 后端 &amp; AI 应用开发工程师" />
+<meta name="twitter:description" content="2026届软件工程本科 · Spring Boot 3 + Spring AI + LangChain4j" />
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "华挺",
+  "jobTitle": "Java 后端 &amp; AI 应用开发工程师",
+  "description": "2026届软件工程本科应届生，专注Java后端与AI Agent应用开发",
+  "email": "965158807@qq.com",
+  "telephone": "+86-155-5662-6164",
+  "alumniOf": {"@type":"CollegeOrUniversity","name":"黄山学院"},
+  "knowsAbout": ["Java","Spring Boot","Spring AI","LangChain4j","RAG","AI Agent"],
+  "worksFor": [{"@type":"Organization","name":"科大讯飞","startDate":"2025-06","endDate":"2026-01"}]
+}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+
+<style>
+:root{--bg:#f5f7fc;--surface:#fff;--surface-2:#eef1f8;--text:#0f172a;--muted:#5a6680;
+  --line:#dce3f0;--brand:#2563eb;--brand-deep:#1d4ed8;--brand-2:#7c3aed;
+  --accent:#0891b2;--shadow-sm:0 2px 8px rgba(15,23,42,.06);
+  --shadow:0 6px 24px rgba(15,23,42,.07);--shadow-lg:0 20px 52px rgba(15,23,42,.12);
+  --radius:18px;--nav-h:64px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h)+20px)}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.72;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+section{padding:80px 0;position:relative}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(245,247,252,.78);
+  backdrop-filter:blur(16px)saturate(180%);border-bottom:1px solid rgba(220,227,240,.55);transition:box-shadow .35s}
+.nav.scrolled{box-shadow:0 2px 20px rgba(15,23,42,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);max-width:1080px;margin:0 auto;padding:0 28px}
+.logo{font-weight:850;font-size:19px;letter-spacing:-.3px;display:flex;align-items:center;gap:6px}
+.logo .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.nav-links{display:flex;gap:30px}
+.nav-links a{color:var(--muted);font-size:14px;font-weight:550;transition:color .22s;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width .25s;border-radius:1px}
+.nav-links a:hover{color:var(--brand)}.nav-links a:hover::after{width:100%}
+.nav-cta{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  padding:8px 20px;border-radius:11px;font-size:13.5px;font-weight:700;
+  transition:transform .22s,box-shadow .22s}.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(37,99,235,.32)}
+.mobile-menu-btn{display:none;background:none;border:none;font-size:24px;cursor:pointer;color:var(--text)}
+@media(max-width:768px){.nav-links{display:none}.mobile-menu-btn{display:block}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:var(--nav-h);left:0;right:0;
+    background:var(--surface);padding:16px 28px 24px;gap:14px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg)}
+  .nav-links.open a::after{bottom:-2px}}
+
+/* HERO */
+.hero{padding-top:110px;padding-bottom:50px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;top:-120px;right:-120px;width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.09),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-80px;left:-80px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(124,58,237,.07),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center;position:relative;z-index:1}
+
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.badge{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);
+  padding:6px 15px;border-radius:999px;font-size:12.8px;color:var(--muted);font-weight:600;box-shadow:var(--shadow-sm)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 3px rgba(8,145,178,.2);animation:pulse-dot 2s infinite}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.45}}
+
+h1.hero-title{font-size:54px;line-height:1.1;margin-bottom:14px;font-weight:900;letter-spacing:-1.2px}
+h1.hero-title .grad{background:linear-gradient(135deg,var(--brand),var(--brand-2)48%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-role{font-size:20px;color:var(--muted);font-weight:650;margin-bottom:18px}
+.hero-desc{font-size:16px;color:var(--muted);max-width:560px;line-height:1.75;margin-bottom:30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{padding:13px 26px;border-radius:13px;font-weight:700;font-size:14.5px;
+  transition:all .25s cubic-bezier(.4,0,.2,1);display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 24px rgba(37,99,235,.28)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(37,99,235,.38)}
+.btn-ghost{background:var(--surface);border:1px solid var(--line);color:var(--text);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+
+.avatar{width:200px;height:200px;border-radius:30px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand)0%,var(--brand-2)55%,var(--accent));
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:76px;font-weight:900;
+  box-shadow:var(--shadow-lg);position:relative;animation:float-avatar 6s ease-in-out infinite}
+@keyframes float-avatar{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.avatar-ring{position:absolute;inset:-4px;border-radius:34px;border:2px dashed rgba(255,255,255,.25);
+  animation:spin-slow 24s linear infinite}@keyframes spin-slow{to{transform:rotate(360deg)}}
+@media(max-width:768px){.hero-grid{grid-template-columns:1fr;gap:36px;text-align:center}
+  h1.hero-title{font-size:38px}.hero-desc{max-width:none}.hero-actions{justify-content:center}
+  .badge-row{justify-content:center}.avatar{width:130px;height:130px;font-size:50px;border-radius:24px;order:-1;margin:0 auto}}
+
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px;position:relative;z-index:1}
+.stat-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 18px;text-align:center;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.stat-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));opacity:0;transition:opacity .25s}
+.stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.stat-card:hover::before{opacity:1}
+.stat-num{font-size:30px;font-weight:900;background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:transparent}
+.stat-lbl{font-size:13px;color:var(--muted);margin-top:4px;font-weight:550}
+@media(max-width:580px){.stats-bar{grid-template-columns:repeat(2,1fr)}}
+
+/* SECTIONS */
+.sec-head{margin-bottom:40px}
+.sec-label{display:inline-flex;align-items:center;gap:8px;color:var(--brand);font-weight:750;font-size:13px;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+.sec-label::before{content:"";width:22px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+.sec-head h2{font-size:34px;font-weight:830;letter-spacing:-.6px}
+.sec-head .sub{color:var(--muted);margin-top:8px;font-size:16px;line-height:1.6}
+
+/* ABOUT */
+.about-container{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:40px 40px 36px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.about-container::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--accent))}
+.about-lead{font-size:19px;color:var(--text);font-weight:700;margin-bottom:16px;line-height:1.6}
+.about-body{font-size:16px;color:#334155;line-height:1.82}
+.highlight{color:var(--brand);font-weight:650}
+
+/* SKILLS */
+.skills-section{background:var(--surface-2)}.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:720px){.skills-grid{grid-template-columns:1fr}}
+.skill-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px;box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s}
+.skill-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.skill-icon{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px}
+.skill-title{font-size:17px;font-weight:750;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--surface-2);border:1px solid var(--line);color:#3b4a61;font-size:13px;
+  font-weight:600;padding:5px 13px;border-radius:9px;transition:all .2s}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.core{background:linear-gradient(135deg,rgba(37,99,235,.1),rgba(124,58,237,.08));
+  border-color:rgba(37,99,235,.22);color:var(--brand-deep);font-weight:700}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:2.5px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:2px}
+.tl-item{position:relative;margin-bottom:32px}.tl-item:last-child{margin-bottom:0}
+.tl-dot{position:absolute;left:-29px;top:6px;width:18px;height:18px;border-radius:50%;
+  background:var(--surface);border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(37,99,235,.1)}
+.tl-body{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.tl-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.tl-org{font-size:19px;font-weight:750}
+.tl-date{color:var(--muted);font-size:13.5px;font-weight:650;white-space:nowrap;
+  background:var(--surface-2);padding:3px 12px;border-radius:8px}
+.tl-pos{color:var(--brand);font-weight:700;font-size:14.5px;margin-bottom:16px}
+.tl-body ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.tl-body li{position:relative;padding-left:22px;color:#3b4a61;font-size:14.8px;line-height:1.68}
+.tl-body li::before{content:"▹";position:absolute;left:0;color:var(--accent);font-weight:800;font-size:16px}
+
+/* PROJECTS */
+.proj-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:36px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.proj-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.proj-card::before{content:"";position:absolute;top:0;left:0;width:5px;height:100%;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.proj-header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.proj-star{font-size:16px}.proj-name{font-size:22px;font-weight:800}
+.proj-tech{color:var(--muted);font-size:14px;font-weight:500;margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap}
+.proj-tech span{background:var(--surface-2);padding:2px 10px;border-radius:6px;font-size:12.5px;font-weight:600}
+.proj-desc{color:#3b4a61;font-size:15px;line-height:1.72;margin-bottom:20px}
+.proj-work-title{font-size:14px;color:var(--brand);font-weight:750;letter-spacing:.5px;text-transform:uppercase;margin:18px 0 12px}
+.proj-work-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.proj-work-list li{position:relative;padding-left:22px;color:#3b4a61;font-size:14.5px;line-height:1.68}
+.proj-work-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.arch-diagram{margin:24px 0 8px;border-radius:14px;overflow:hidden;
+  background:linear-gradient(135deg,#fafbff,#f0f4ff);border:1px solid var(--line);padding:20px}
+.arch-diagram svg{width:100%;height:auto;display:block}
+
+/* CONTACT */
+.cta-section{background:linear-gradient(140deg,#0c1222 0%,#162038 50%,#1e2940 100%);
+  border-radius:26px;padding:62px 40px;text-align:center;position:relative;overflow:hidden;color:#fff;box-shadow:var(--shadow-lg)}
+.cta-section::before{content:"";position:absolute;top:-100px;right:-100px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.15),transparent 70%)}
+.cta-section::after{content:"";position:absolute;bottom:-80px;left:-80px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(124,58,237,.12),transparent 70%)}
+.cta-inner{position:relative;z-index:1}
+.cta-section h2{font-size:34px;font-weight:830;margin-bottom:12px}
+.cta-section p.sub-text{color:#94a3b8;font-size:17px;margin-bottom:32px}
+.contact-cards{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.ccard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(8px);color:#fff;padding:16px 26px;border-radius:14px;font-weight:650;font-size:15px;
+  display:inline-flex;align-items:center;gap:10px;transition:all .25s;cursor:pointer}
+.ccard:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.extra-links{margin-top:24px}
+.extra-link{color:#94a3b8;font-size:14px;font-weight:550;display:inline-flex;align-items:center;gap:6px;margin:0 14px;transition:color .2s}
+.extra-link:hover{color:#fff}
+
+footer{text-align:center;padding:42px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line);background:var(--surface)}
+
+.btt{position:fixed;bottom:28px;right:28px;z-index:98;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:none;cursor:pointer;
+  font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(37,99,235,.32);
+  opacity:0;transform:translateY(12px);transition:all .3s}
+.btt.show{opacity:1;transform:translateY(0)}.btt:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(37,99,235,.42)}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease-out,transform .65s ease-out}
+.reveal.in{opacity:1;transform:none}.reveal-delay-1{transition-delay:.08s}.reveal-delay-2{transition-delay:.16s}
+.reveal-delay-3{transition-delay:.24s}.reveal-delay-4{transition-delay:.32s}
+
+@media print{
+  body{background:#fff}.nav,.btt,.avatar-ring{display:none!important}
+  section{padding:20px 0;break-inside:avoid}.reveal{opacity:1!important;transform:none!important}
+  *{break-after:avoid}.cta-section{background:#f5f5f5;color:#333;border:1px solid #ddd}
+  .ccard{border:1px solid #ccc;background:#fff;color:#333}
+}
+</style>
+</head>
+
+<body>
+<header class="nav" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="#"><span class="mark">华</span>华挺.dev</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">关于我</a><a href="#skills">技术栈</a><a href="#exp">经历</a><a href="#projects">核心项目</a><a href="#contact">联系</a>
+    </nav>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">立即联系</button>
+    <button class="mobile-menu-btn" id="menuBtn" aria-label="菜单">&#9776;</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="badge-row reveal"><span class="badge"><span class="dot"></span> 2026 届应届生 · 可立即到岗</span></div>
+        <h1 class="hero-title reveal reveal-delay-1">我是<br><span class="grad">华 挺</span><br>
+          <span style="font-size:.58em;font-weight:800;color:var(--muted)">Java 后端 × AI 应用开发</span></h1>
+        <p class="hero-role reveal reveal-delay-2">专注 Spring Boot 3 · Spring AI · LangChain4j · AI Agent</p>
+        <p class="hero-desc reveal reveal-delay-2">把大模型能力真正落地到工程中——从<strong>RAG 检索增强</strong>、<strong>ReAct 智能体编排</strong>，
+          到<strong>多级缓存</strong>、<strong>分布式限流</strong>与<strong>容器化部署</strong>，做能扛住高并发的 AI 应用后端。</p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a class="btn btn-primary" href="#projects">🚀 看我的项目</a>
+          <a class="btn btn-ghost" href="mailto:965158807@qq.com">✉️ 发邮件给我</a>
+        </div>
+      </div>
+      <div class="avatar reveal"><span class="avatar-ring"></span>华</div>
+    </div>
+    <div class="stats-bar">
+      <div class="stat-card reveal"><div class="stat-num">2</div><div class="stat-lbl">企业级 AI 项目</div></div>
+      <div class="stat-card reveal reveal-delay-1"><div style="font-size:30px;font-weight:900;background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:transparent;">7+</div><div class="stat-lbl">月大厂实习</div></div>
+      <div class="stat-card reveal reveal-delay-2"><div class="stat-num">Java 21</div><div class="stat-lbl">主力技术栈</div></div>
+      <div class="stat-card reveal reveal-delay-3"><div class="stat-num">AI</div><div class="stat-lbl">应用开发方向</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-label">About Me</div><h2>关于我</h2></div>
+    <div class="about-container reveal">
+      <p class="about-lead">性格随和稳重，处事踏实认真，责任心强。</p>
+      <p class="about-body">软件工程本科（<strong style="color:var(--brand)">黄山学院</strong>，2022 – 2026），具备良好的团队协作意识，尊重领导与前辈，服从工作安排。<br><br>
+        肯钻研、能吃苦，乐于主动深耕 <span class="highlight">Java 后端及 AI 应用开发</span> 前沿技术，能够快速适配岗位业务需求。<br><br>持有机动车驾驶证，出行便利。</p>
+    </div>
+  </div>
+</section>
+
+<section class="skills-section" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-label">Tech Stack</div><h2>技术栈</h2><p class="sub">核心方向：Java 后端工程 + AI 应用落地</p></div>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><div class="skill-icon" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe)">☕</div>
+        <div class="skill-title">后端 · 核心技术</div><div class="tags">
+          <span class="tag core">Java 21</span><span class="tag core">Spring Boot 3</span><span class="tag core">Spring AI</span>
+          <span class="tag core">LangChain4j</span><span class="tag core">MyBatis-Flex</span><span class="tag core">RAG</span>
+          <span class="tag core">PGvector</span><span class="tag core">ReAct Agent</span></div></div>
+      <div class="skill-card reveal reveal-delay-1"><div class="skill-icon" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe)">🗄️</div>
+        <div class="skill-title">后端 · 技术生态</div><div class="tags">
+          <span class="tag">Spring Cloud Alibaba</span><span class="tag">Dubbo</span><span class="tag">Nacos</span>
+          <span class="tag">Redis</span><span class="tag">Redisson</span><span class="tag">MySQL</span>
+          <span class="tag">Elasticsearch</span><span class="tag">Ollama</span><span class="tag">COS 对象存储</span>
+          <span class="tag">Selenium</span><span class="tag">Jsoup</span><span class="tag">iText</span></div></div>
+      <div class="skill-card reveal reveal-delay-2"><div class="skill-icon" style="background:linear-gradient(135deg,#fef3c7,#fde68a)">⚙️</div>
+        <div class="skill-title">中间件 &amp; DevOps</div><div class="tags">
+          <span class="tag">Nginx 反向代理</span><span class="tag">Jenkins CI/CD</span><span class="tag">GitLab CI/CD</span>
+          <span class="tag">Docker 容器化</span><span class="tag">Linux 运维</span><span class="tag">Prometheus 监控</span>
+          <span class="tag">Grafana 可视化</span><span class="tag">ARMS</span><span class="tag">Serverless</span></div></div>
+      <div class="skill-card reveal reveal-delay-3"><div class="skill-icon" style="background:linear-gradient(135deg,#ccfbf1,#99f6e4)">🎨</div>
+        <div class="skill-title">前端技能</div><div class="tags">
+          <span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">Vite</span>
+          <span class="tag">Pinia</span><span class="tag">Ant Design Vue</span>
+          <span class="tag">SSE 流式推送</span><span class="tag">iframe/postMessage</span><span class="tag">Axios</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="exp">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-label">Experience</div><h2>实习经历</h2></div>
+    <div class="timeline">
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-body">
+        <div class="tl-top"><div class="tl-org">科大讯飞 · 智慧城市事业部</div><span class="tl-date">2025.06 – 2026.01</span></div>
+        <div class="tl-pos">📍 合肥 · Java 后端工程师助理</div>
+        <ul>
+          <li><strong>郑州市某区事件中枢平台：</strong>参与政务服务系统迭代与日常维护，协助开发事件上报基础接口、开展数据校验，保障业务稳定流转；配合工程师进行查询性能优化，运用 Redis 缓存字典数据减轻数据库查询压力。</li>
+          <li><strong>数据要素流通平台：</strong>负责社区论坛边缘业务模块后端开发，基于 Java + SpringBoot 协助实现发帖、评论、点赞收藏等功能；借助 Redis 缓存热点数据优化页面响应，协同前端完成联调上线。</li>
+        </ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="background:var(--surface-2)">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-label">Projects</div><h2>核心项目</h2><p class="sub">两个从零到一的企业级 AI 应用，覆盖架构设计到生产部署的全链路</p></div>
+
+<!-- PROJECT 1 -->
+<div class="proj-card reveal" style="margin-bottom:24px">
+  <div class="proj-header"><span class="proj-star">⭐</span><div class="proj-name">子玉 · AI 零代码应用生成平台</div></div>
+  <div class="proj-tech"><span>Spring Boot 3</span><span>Java 21</span><span>LangChain4j</span><span>LangGraph4j</span><span>Docker</span></div>
+  <p class="proj-desc">用户通过自然语言描述需求，平台依托 <strong>AI 智能代理</strong>自动完成素材搜集、前端代码生成、质量校验、工程打包构建，支持 Web 应用一键部署上线。整合多级缓存、分布式限流、异步任务编排等方案，保障高并发场景下的系统性能与稳定性。</p>
+
+  <div class="arch-diagram">
+  <svg viewBox="0 0 780 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="280" y="10" width="220" height="38" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="390" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" font-family="sans-serif">👤 自然语言输入（需求描述）</text>
+    <defs><marker id="ah1" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#94a3b8"/></marker></defs>
+    <path d="M390 48 L390 67" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah1)"/>
+    <rect x="160" y="72" width="460" height="48" rx="12" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+    <text x="390" y="93" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed" font-family="sans-serif">🧠 AI 智能代理层 — LangGraph4j 工作流编排</text>
+    <text x="390" y="110" text-anchor="middle" font-size="10.5" fill="#6b7280" font-family="sans-serif">素材采集 → 代码生成 → 自检审核 → 工程打包 → 校验拦截防幻觉</text>
+    <path d="M390 120 L390 138 M390 138 L170 158 M390 138 L390 158 M390 138 L610 158" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ah1)"/>
+    <rect x="40" y="163" width="200" height="42" rx="10" fill="#ecfdf5" stroke="#86efac" stroke-width="1.5"/>
+    <text x="140" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#059669" font-family="sans-serif">⚡ 性能优化层</text>
+    <text x="140" y="196" text-anchor="middle" font-size="10" fill="#4b5563" font-family="sans-serif">Caffeine+Redis 多级缓存 · 分布式限流 · Java21 虚拟线程</text>
+    <rect x="290" y="163" width="200" height="42" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="390" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706" font-family="sans-serif">🔧 大模型集成</text>
+    <text x="390" y="196" text-anchor="middle" font-size="10" fill="#4b5563" font-family="sans-serif">统一调用入口 · Prompt 优化 · SSE 流式响应</text>
+    <rect x="540" y="163" width="210" height="42" rx="10" fill="#fdf4ff" stroke="#f9a8d4" stroke-width="1.5"/>
+    <text x="645" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#db2777" font-family="sans-serif">🐳 DevOps &amp; 部署</text>
+    <text x="645" y="196" text-anchor="middle" font-size="10" fill="#4b5563" font-family="sans-serif">Docker · Nginx · Prometheus/Grafana/ARMS 监控</text>
+    <path d="M390 205 L390 225" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah1)"/>
+    <rect x="290" y="228" width="200" height="28" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="390" y="247" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb" font-family="sans-serif">✅ Web 应用 一键部署上线</text>
+  </svg>
+  </div>
+
+  <div class="proj-work-title">核心工作</div>
+  <ul class="proj-work-list">
+    <li>搭建后端基础架构，整合 Hutool / Lombok / Knife4j 组件，自定义全局异常处理器规范报错；使用 MyBatis-Flex 自动化生成数据层代码，简化 CRUD 开发，提升团队迭代效率。</li>
+    <li>集成多款主流大模型封装统一调用入口；结合<strong>少样本学习 + 思维链（CoT）</strong>优化 Prompt，提升自动代码生成精准度；开发 SSE 流式响应接口，搭配 Redis 实现 AI 对话历史持久化。</li>
+    <li>基于 <strong>LangGraph4j 编排可视化 AI 自动化工作流</strong>，串联素材采集 → 代码生成 → 自检审核全链路；通过校验拦截机制有效解决大模型幻觉问题。</li>
+    <li>Caffeine+Redis 多级缓存、Redisson+AOP 接口级分布式限流、<strong>Java 21 虚拟线程</strong>异步处理耗时任务，提升整体吞吐量。</li>
+    <li>Dockerfile 容器化精简打包 + Nginx 反向代理；接入 ARMS、Prometheus、Grafana 搭建监控体系，实现接口指标、大模型用量可视化告警。</li>
+  </ul>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="proj-card reveal">
+  <div class="proj-header"><span class="proj-star">⭐</span><div class="proj-name">AI 恋爱大师智能体平台</div></div>
+  <div class="proj-tech"><span>Spring Boot 3</span><span>Spring AI</span><span>RAG</span><span>PGvector</span><span>ReAct Agent</span><span>MCP</span></div>
+  <p class="proj-desc">一款基于 <strong>Spring Boot 3 + Spring AI</strong> 打造的情感陪伴智能体系统，面向恋爱社交场景提供专业话术指导、情感答疑、定制约会规划。集成 RAG 向量知识库、结构化工具调用、MCP 模型上下文服务，依托 ReAct 自主推理架构让 AI 具备任务拆解、决策、闭环执行能力。</p>
+
+  <div class="arch-diagram">
+  <svg viewBox="0 0 780 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="280" y="8" width="220" height="36" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="390" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" font-family="sans-serif">💬 用户提问 / 场景描述</text>
+    <defs><marker id="ah2" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#94a3b8"/></marker></defs>
+    <path d="M390 44 L390 63" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah2)"/>
+    <rect x="230" y="68" width="320" height="50" rx="12" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.8"/>
+    <text x="390" y="89" text-anchor="middle" font-size="13" font-weight="800" fill="#7c3aed" font-family="sans-serif">🤖 分层 ReAct 智能体（自研）</text>
+    <text x="390" y="107" text-anchor="middle" font-size="10.5" fill="#6b7280" font-family="sans-serif">自主任务拆解 → 分步决策 → 循环执行 · 步数限制 · 死循环检测</text>
+    <path d="M390 118 L390 136 M390 136 L150 156 M390 136 L390 156 M390 136 L630 156" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ah2)"/>
+    <rect x="20" y="161" width="215" height="52" rx="10" fill="#ecfdf5" stroke="#86efac" stroke-width="1.5"/>
+    <text x="127" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#059669" font-family="sans-serif">📚 RAG 检索增强体系</text>
+    <text x="127" y="198" text-anchor="middle" font-size="9.8" fill="#4b5563" font-family="sans-serif">文档读取→切片→向量化 → PGvector语义检索 → 查询重写·元数据过滤</text>
+    <rect x="282" y="161" width="216" height="52" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="390" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706" font-family="sans-serif">🛠️ AI 工具箱（自研）</text>
+    <text x="390" y="198" text-anchor="middle" font-size="9.8" fill="#4b5563" font-family="sans-serif">联网搜索 · Jsoup抓取 · iText PDF报告 · 文件管理 · 统一注册中心</text>
+    <rect x="543" y="161" width="218" height="52" rx="10" fill="#fdf4ff" stroke="#f9a8d4" stroke-width="1.5"/>
+    <text x="652" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#db2777" font-family="sans-serif">🧩 模型 &amp; 上下文服务</text>
+    <text x="652" y="198" text-anchor="middle" font-size="9.8" fill="#4b5563" font-family="sans-serif">通义千问 · Ollama本地模型 · MCP · 角色化Prompt · 用户隔离</text>
+    <path d="M127 213 L390 232 M390 213 L390 232 M652 213 L390 232" stroke="#94a3b8" stroke-width="1.5"/><circle cx="390" cy="232" r="4" fill="#94a3b8"/>
+    <path d="M390 236 L390 248" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah2)"/>
+    <rect x="270" y="250" width="240" height="28" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="390" y="269" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb" font-family="sans-serif">📡 SSE 流式输出 · Serverless 弹性部署</text>
+  </svg>
+  </div>
+
+  <div class="proj-work-title">核心工作</div>
+  <ul class="proj-work-list">
+    <li>整合 Spring AI、LangChain4j 主流 AI 开发框架，统一封装通义千问、Ollama 本地大模型调用逻辑，支持按需灵活切换；针对情感场景定制角色化 Prompt。</li>
+    <li><strong>独立搭建完整 RAG 检索增强体系：</strong>完成文档读取、切片、向量化处理；基于 PGvector 实现语义相似度检索，通过<strong>查询重写、元数据过滤</strong>优化召回精度。</li>
+    <li><strong>自研 AI 工具箱：</strong>联网搜索、Jsoup 网页抓取、iText 定制 PDF 报告生成、本地文件管理；设计<strong>统一工具注册中心</strong>，结合用户上下文隔离机制保障并发安全。</li>
+    <li><strong>自研分层 ReAct 智能体：</strong>任务自主拆分、分步决策、循环执行；增加最大步数限制与死循环检测，解决智能体卡顿闭环问题。</li>
+    <li>SseEmitter 实时流式推送思考步骤；Docker 容器化 + <strong>Serverless 云服务</strong>弹性扩缩容部署，降低运维成本。</li>
+  </ul>
+</div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-section reveal">
+      <div class="cta-inner">
+        <h2>期待与你共事 👋</h2>
+        <p class="sub-text">正在寻找 Java 后端 / AI 应用开发相关岗位，欢迎随时联系交流。</p>
+        <div class="contact-cards">
+          <a class="ccard" href="mailto:965158807@qq.com">✉️ 965158807@qq.com</a>
+          <a class="ccard" href="tel:15556626164">📱 155-5662-6164</a>
+        </div>
+        <div class="extra-links">
+          <a class="extra-link" href="#" title="GitHub（待补充）">🐙 GitHub</a>
+          <a class="extra-link" href="#" title="LinkedIn（待补充）">💼 LinkedIn</a>
+          <a class="extra-link" href="javascript:window.print()" title="打印页面为PDF">🖨️ 打印简历</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>&copy; 2026 华挺 · Built with ❤️ using WorkBuddy</footer>
+
+<button class="btt" id="bttBtn" title="回到顶部">↑</button>
+
+<script>
+// Scroll Reveal
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.12});els.forEach(function(el){io.observe(el)});
+})();
+// Nav scroll effect + back-to-top
+(function(){
+  var nav=document.getElementById('navbar'),btt=document.getElementById('bttBtn');
+  window.addEventListener('scroll',function(){var y=window.scrollY;
+    if(y>60)nav.classList.add('scrolled');else nav.classList.remove('scrolled');
+    if(y>400)btt.classList.add('show');else btt.classList.remove('show')});
+  btt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+// Mobile menu
+(function(){
+  var btn=document.getElementById('menuBtn'),links=document.getElementById('navLinks');
+  if(btn&&links)btn.addEventListener('click',function(){links.classList.toggle('open')});
+})();
+</script>
+</body>
+</html>
